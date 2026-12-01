@@ -1,0 +1,11 @@
+FROM "C:\Users\user\Desktop\ai\QWEN\josiefied-qwen2.5-7b-instruct-abliterated-v2-q4_k_m (2).gguf"
+
+TEMPLATE """{{- if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}{{- range .Messages }}<|im_start|>{{ .Role }}
+{{ .Content }}<|im_end|>
+{{ end }}<|im_start|>assistant
+"""
+
+PARAMETER stop "<|im_start|>"
+PARAMETER stop "<|im_end|>"

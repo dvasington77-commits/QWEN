@@ -1,0 +1,10 @@
+outputs/
+logs/
+__pycache__/
+settings.json
+history.json
+favorites.txt
+*.gguf
+*.safetensors
+*.bin
+*.ckpt
