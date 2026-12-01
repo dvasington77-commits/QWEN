@@ -1,0 +1,4 @@
+gradio
+ollama
+requests
+Pillow
